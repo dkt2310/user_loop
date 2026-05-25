@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        input[type=text]{
+            color: white;
+            background-color: black;
+
+        }
+
+        label{
+            text-transform: uppercase;
+            font-weight: bold;
+            font-size: 30px;
+            color: rgb(9, 49, 49);
+        }
+
+        button{
+            color: white;
+            background-color: rgb(1, 31, 1);
+            border-radius: 50px;
+            height: 30px;
+            width: 80px;
+        }
+
+      
+    </style>
+</head>
+<body>
+    <label for="">number</label>
+    <input type="text" id="num">
+    <br>
+    <br>
+   
+
+    <button onclick="abc()">print</button>
+
+    <p id="output"></p>
+    
+    <script>
+
+
+   function abc() {
+    let num = document.getElementById("num").value;
+
+    let text ="";
+
+
+    for (let index = 1; index <= num; index++) {
+
+        text += index +"<br>"
+       
+        
+    }
+     document.getElementById("output").innerHTML=text;
+
+   }
+    
+
+
+    </script>
+</body>
+</html>
